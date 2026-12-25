@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# WatchOnce temporary extraction outputs
+.watch-once-tmp/
+tmp_watch_once/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Local recordings & extracted audio (prevent accidental commits of personal media)
+*.mov
+*.mp4
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.m4a
